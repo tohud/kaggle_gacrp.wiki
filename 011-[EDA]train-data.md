@@ -87,8 +87,6 @@ traindataについて、項目別のデータ件数分布と、項目値別のtr
   
 # campaign関連
   
-* 
-  
 ![](https://github.com/tohud/kaggle_gacrp/wiki/images/011_EDA/campaign_count.png)
 ![](https://github.com/tohud/kaggle_gacrp/wiki/images/011_EDA/campaign_TR.png)
   
